@@ -1,0 +1,76 @@
+/* ========== PAGE DOCUMENTS PRINCIPALE ========== */
+.documents-page {
+  padding: 30px 40px;
+}
+
+.documents-page-titre {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 20px 0;
+}
+
+.documents-page-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.documents-page-sous-titre {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+}
+
+.documents-categories-liste {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+}
+
+.documents-categorie-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.documents-categorie-item:last-child {
+  border-bottom: none;
+}
+
+.documents-categorie-item:hover {
+  background-color: #f5f6f7;
+}
+
+.documents-categorie-gauche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #333;
+}
+
+.documents-categorie-icone {
+  font-size: 20px;
+  opacity: 0.6;
+}
+
+.documents-categorie-fleche {
+  font-size: 20px;
+  color: #999;
+}
+
+.documents-liste-page {
+  margin-top: 30px;
+}
+
+.documents-liste-page h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}

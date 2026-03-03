@@ -1,0 +1,1167 @@
+/* ========== LAYOUT PRINCIPAL COMPTA ========== */
+.compta-layout {
+  display: flex;
+  min-height: calc(100vh - 48px);
+  background-color: #f5f6f7;
+}
+
+.compta-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 32px;
+}
+
+/* ========== SIDEBAR COMPTA ========== */
+.compta-sidebar {
+  width: 200px;
+  background-color: #fff;
+  border-right: 1px solid var(--couleur-bordure);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: width 0.2s;
+  flex-shrink: 0;
+}
+
+.compta-sidebar.collapsed {
+  width: 56px;
+}
+
+.compta-sidebar-header {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  min-height: 20px;
+}
+
+.compta-sidebar-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--couleur-texte);
+}
+
+.compta-sidebar-toggle {
+  position: absolute;
+  right: -14px;
+  top: 60px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--couleur-primaire);
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s;
+}
+
+.compta-sidebar-toggle:hover {
+  background: var(--couleur-primaire-hover);
+}
+
+.compta-sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 6px;
+  gap: 1px;
+}
+
+.compta-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  border-radius: 6px;
+  text-align: left;
+  width: 100%;
+  transition: background-color 0.15s;
+}
+
+.compta-nav-item:hover {
+  background-color: #f0f2f5;
+}
+
+.compta-nav-item.active {
+  background-color: var(--couleur-primaire);
+  color: white;
+}
+
+.compta-nav-item.active .cicon {
+  color: white;
+}
+
+.compta-nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  flex-shrink: 0;
+}
+
+.compta-nav-label {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.compta-nav-arrow {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.compta-sidebar.collapsed .compta-nav-label,
+.compta-sidebar.collapsed .compta-nav-arrow {
+  display: none;
+}
+
+.compta-sidebar-bottom {
+  margin-top: auto;
+  padding: 14px;
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.compta-sidebar-bottom .logo-m {
+  font-size: 26px;
+}
+
+/* ========== DASHBOARD COMPTA ========== */
+.compta-dashboard {
+  max-width: 960px;
+}
+
+.compta-dashboard-header {
+  margin-bottom: 20px;
+}
+
+.compta-dashboard-greeting {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 4px 0;
+}
+
+.compta-dashboard-subtitle {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0;
+}
+
+/* Onglets */
+.compta-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--couleur-bordure);
+  margin-bottom: 20px;
+}
+
+.compta-tabs-list {
+  display: flex;
+  gap: 0;
+}
+
+.compta-tab {
+  padding: 10px 18px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--couleur-texte-secondaire);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.compta-tab:hover {
+  color: var(--couleur-texte);
+}
+
+.compta-tab.active {
+  color: var(--couleur-primaire);
+  border-bottom-color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+.compta-toggle-premiers-pas {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  cursor: pointer;
+}
+
+.compta-toggle-premiers-pas input {
+  accent-color: var(--couleur-primaire);
+}
+
+/* Bannière progrès */
+.compta-progress-banner {
+  background: var(--couleur-primaire-light);
+  border: 1px solid var(--couleur-primaire);
+  border-radius: var(--rayon-bordure);
+  padding: 14px 18px;
+  margin-bottom: 20px;
+}
+
+.compta-progress-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.compta-progress-text {
+  font-size: 13px;
+  color: var(--couleur-texte);
+}
+
+.compta-progress-bar {
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.compta-progress-fill {
+  height: 100%;
+  background: var(--couleur-primaire);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Grille cartes */
+.compta-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.compta-action-card {
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+
+.compta-action-card:hover {
+  box-shadow: var(--ombre-carte);
+}
+
+.compta-action-card.completed {
+  opacity: 0.7;
+}
+
+.compta-card-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--couleur-primaire-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.compta-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 6px 0;
+}
+
+.compta-card-desc {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  line-height: 1.5;
+  margin: 0 0 14px 0;
+  flex: 1;
+}
+
+.compta-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: var(--couleur-primaire);
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  align-self: flex-start;
+}
+
+.compta-card-btn:hover {
+  background: var(--couleur-primaire-hover);
+}
+
+/* Placeholder onglets */
+.compta-tab-content {
+  padding: 40px 0;
+}
+
+.compta-tab-placeholder {
+  text-align: center;
+  color: var(--couleur-texte-secondaire);
+}
+
+.compta-tab-placeholder h3 {
+  font-size: 16px;
+  color: var(--couleur-texte);
+  margin: 12px 0 6px;
+}
+
+.compta-tab-placeholder p {
+  font-size: 13px;
+}
+
+/* ========== OVERLAY PLEIN ÉCRAN ========== */
+.compta-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.compta-overlay-content {
+  background: #fff;
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.compta-overlay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+.compta-overlay-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--couleur-texte);
+}
+
+.compta-overlay-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ========== PREFERENCES DOCUMENTS ========== */
+.compta-prefs-layout {
+  max-width: 1400px;
+}
+
+.compta-prefs-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.compta-prefs-left {
+  width: 420px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  border-right: 1px solid var(--couleur-bordure);
+  padding: 16px;
+}
+
+.compta-prefs-right {
+  flex: 1;
+  overflow-y: auto;
+  background: #f9f9fb;
+  display: flex;
+  flex-direction: column;
+}
+
+.compta-prefs-preview-header {
+  padding: 12px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--couleur-texte-secondaire);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+/* Accordions */
+.compta-accordion {
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.compta-accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  transition: background-color 0.15s;
+}
+
+.compta-accordion-header:hover {
+  background: #f0f2f5;
+}
+
+.compta-accordion-header.expanded {
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.compta-accordion-body {
+  padding: 16px;
+}
+
+.compta-pref-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sous-onglets */
+.compta-subtabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--couleur-bordure);
+  margin-bottom: 12px;
+}
+
+.compta-subtab {
+  padding: 8px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.compta-subtab.active {
+  color: var(--couleur-primaire);
+  border-bottom-color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+.compta-pref-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Upload zone */
+.compta-upload-zone {
+  border: 2px dashed var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 24px;
+  text-align: center;
+  color: var(--couleur-texte-secondaire);
+  font-size: 12px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+
+.compta-upload-zone:hover {
+  border-color: var(--couleur-primaire);
+}
+
+.compta-upload-zone-sm {
+  padding: 14px;
+}
+
+.compta-upload-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Color picker */
+.compta-color-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.compta-color-picker input[type="color"] {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.compta-color-picker span {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  font-family: monospace;
+}
+
+/* ========== APERÇU DOCUMENT ========== */
+.compta-doc-preview {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.compta-doc-page {
+  width: 400px;
+  min-height: 560px;
+  background: white;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.compta-doc-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.compta-doc-logo-area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compta-doc-logo-placeholder {
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.compta-doc-logo-size-petit {
+  width: 40px;
+  height: 24px;
+}
+
+.compta-doc-logo-size-moyen {
+  width: 60px;
+  height: 36px;
+}
+
+.compta-doc-logo-size-grand {
+  width: 80px;
+  height: 48px;
+}
+
+.compta-doc-company {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+}
+
+.compta-doc-dest {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+}
+
+.compta-doc-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.compta-doc-infos {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 9px;
+  color: #666;
+}
+
+.compta-doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+  font-size: 9px;
+}
+
+.compta-doc-table th {
+  padding: 4px 6px;
+  text-align: left;
+  font-size: 8px;
+}
+
+.compta-doc-table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.compta-doc-totals {
+  margin-left: auto;
+  width: 160px;
+}
+
+.compta-doc-total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  font-size: 9px;
+}
+
+.compta-doc-total-ttc {
+  border-top: 1px solid #333;
+  padding-top: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.compta-doc-mentions {
+  font-size: 8px;
+  margin-top: 12px;
+  padding: 6px;
+  background: #f9f9fb;
+  border-radius: 3px;
+}
+
+.compta-doc-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+  font-size: 8px;
+  color: #999;
+  text-align: center;
+}
+
+.compta-doc-footer p {
+  margin: 2px 0;
+}
+
+/* ========== FACTURE VENTE ========== */
+.compta-facture-layout {
+  max-width: 1100px;
+}
+
+.compta-facture-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.compta-facture-section {
+  margin-bottom: 20px;
+}
+
+.compta-facture-totals {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.compta-totals-block {
+  width: 280px;
+  flex-shrink: 0;
+  background: #f9f9fb;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 14px 18px;
+}
+
+.compta-total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 13px;
+  color: var(--couleur-texte);
+}
+
+.compta-total-ttc {
+  border-top: 2px solid var(--couleur-primaire);
+  padding-top: 8px;
+  margin-top: 4px;
+  font-size: 15px;
+  color: var(--couleur-primaire);
+}
+
+.compta-cell-amount {
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ========== DRAWER ========== */
+.compta-drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 110;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.compta-drawer-panel {
+  width: 480px;
+  max-width: 90vw;
+  background: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+  animation: compta-slide-in-right 0.25s ease-out;
+}
+
+@keyframes compta-slide-in-right {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.compta-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+.compta-drawer-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--couleur-texte);
+}
+
+.compta-drawer-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.compta-drawer-close:hover {
+  color: var(--couleur-texte);
+}
+
+.compta-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.compta-drawer-footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+/* ========== FORMULAIRES DRAWER ========== */
+.compta-drawer-form {
+  padding: 16px 20px;
+}
+
+.compta-drawer-section {
+  margin-bottom: 20px;
+}
+
+.compta-drawer-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0 0 12px 0;
+}
+
+.compta-drawer-intro {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.compta-drawer-actions {
+  padding-top: 16px;
+  border-top: 1px solid var(--couleur-bordure);
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ========== FORMULAIRES COMMUNS ========== */
+.compta-form-group {
+  margin-bottom: 12px;
+}
+
+.compta-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--couleur-texte-secondaire);
+  margin-bottom: 4px;
+}
+
+.compta-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  background: #fff;
+  box-sizing: border-box;
+  transition: border-color 0.15s;
+}
+
+.compta-input:focus {
+  outline: none;
+  border-color: var(--couleur-primaire);
+  box-shadow: 0 0 0 2px var(--couleur-primaire-light);
+}
+
+.compta-input-table {
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.compta-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  resize: vertical;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.compta-textarea:focus {
+  outline: none;
+  border-color: var(--couleur-primaire);
+  box-shadow: 0 0 0 2px var(--couleur-primaire-light);
+}
+
+.compta-form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.compta-form-half {
+  flex: 1;
+}
+
+.compta-form-third {
+  flex: 1;
+}
+
+.compta-form-quarter {
+  flex: 0.7;
+}
+
+/* Radio & Checkbox */
+.compta-radio-group {
+  display: flex;
+  gap: 16px;
+}
+
+.compta-radio {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  cursor: pointer;
+}
+
+.compta-radio input {
+  accent-color: var(--couleur-primaire);
+}
+
+.compta-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.compta-checkbox-row input {
+  accent-color: var(--couleur-primaire);
+}
+
+/* Toggle switch */
+.compta-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.compta-toggle-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--couleur-texte);
+}
+
+.compta-switch {
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 22px;
+}
+
+.compta-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.compta-switch-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+.compta-switch-slider::before {
+  content: '';
+  position: absolute;
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.compta-switch input:checked + .compta-switch-slider {
+  background-color: var(--couleur-primaire);
+}
+
+.compta-switch input:checked + .compta-switch-slider::before {
+  transform: translateX(16px);
+}
+
+.compta-switch-sm {
+  width: 30px;
+  height: 18px;
+}
+
+.compta-switch-sm .compta-switch-slider::before {
+  height: 12px;
+  width: 12px;
+}
+
+.compta-switch-sm input:checked + .compta-switch-slider::before {
+  transform: translateX(12px);
+}
+
+/* Info box */
+.compta-info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #f5f6f7;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.compta-info-box .cicon {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ========== BOUTONS ========== */
+.compta-btn-primary {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 4px;
+  background: var(--couleur-primaire);
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.compta-btn-primary:hover {
+  background: var(--couleur-primaire-hover);
+}
+
+.compta-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.compta-btn-secondary {
+  padding: 8px 20px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--couleur-texte);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.compta-btn-secondary:hover {
+  background: #f5f6f7;
+}
+
+.compta-btn-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px dashed var(--couleur-primaire);
+  border-radius: 4px;
+  background: var(--couleur-primaire-light);
+  color: var(--couleur-primaire);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.compta-btn-add:hover {
+  background: rgba(0, 129, 93, 0.15);
+}
+
+.compta-btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  opacity: 0.6;
+  transition: opacity 0.15s;
+}
+
+.compta-btn-icon:hover {
+  opacity: 1;
+}
+
+/* ========== TABLE ========== */
+.compta-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.compta-table th {
+  padding: 8px 10px;
+  text-align: left;
+  background: #f5f6f7;
+  border-bottom: 1px solid var(--couleur-bordure);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--couleur-texte-secondaire);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.compta-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--couleur-texte);
+}
+
+.compta-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.compta-table-articles td {
+  padding: 4px 6px;
+  vertical-align: middle;
+}
+
+.compta-table-articles th {
+  padding: 6px;
+  font-size: 10px;
+}

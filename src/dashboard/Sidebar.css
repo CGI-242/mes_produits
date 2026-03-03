@@ -1,0 +1,266 @@
+/* ========== SIDEBAR ========== */
+.dashboard-body {
+  display: flex;
+  min-height: calc(100vh - 48px);
+}
+
+.sidebar {
+  width: 180px;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  position: relative;
+  transition: width 0.2s;
+}
+
+.sidebar.collapsed {
+  width: 60px;
+}
+
+.sidebar-search {
+  padding: 8px 12px;
+  position: relative;
+}
+
+.sidebar-search input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.sidebar-search input:focus {
+  text-align: left;
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #999;
+}
+
+.sidebar.collapsed .sidebar-search {
+  display: none;
+}
+
+.sidebar-toggle {
+  position: absolute;
+  right: -14px;
+  top: 70px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #00815d;
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s;
+}
+
+.sidebar-toggle:hover {
+  background: #006b4d;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 8px;
+  gap: 2px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  border-radius: 8px;
+  text-align: left;
+  transition: background-color 0.15s;
+}
+
+.nav-item:hover {
+  background-color: #f0f2f5;
+}
+
+.nav-item.active {
+  background-color: #00815d;
+  color: white;
+}
+
+.nav-icon {
+  font-size: 16px;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Tableau de bord : grille 4 carres */
+.icon-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  width: 16px;
+  height: 16px;
+}
+
+.icon-grid span {
+  background-color: #555;
+  border-radius: 2px;
+}
+
+.nav-item.active .icon-grid span {
+  background-color: white;
+}
+
+/* Rapports : cercle */
+.icon-circle {
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid #555;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.nav-item.active .icon-circle {
+  border-color: white;
+}
+
+/* Annonces : megaphone */
+.icon-megaphone {
+  width: 16px;
+  height: 14px;
+  position: relative;
+}
+
+.icon-megaphone::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 8px;
+  height: 10px;
+  background-color: #555;
+  border-radius: 2px;
+}
+
+.icon-megaphone::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 6px;
+  width: 0;
+  height: 0;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 10px solid #555;
+}
+
+.nav-item.active .icon-megaphone::before,
+.nav-item.active .icon-megaphone::after {
+  background-color: white;
+}
+
+.nav-item.active .icon-megaphone::after {
+  border-left-color: white;
+  background-color: transparent;
+}
+
+/* Entreprise : deux personnes */
+.icon-people {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  width: 18px;
+  height: 16px;
+}
+
+.icon-people span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon-people span:first-child {
+  margin-right: -2px;
+}
+
+.icon-people span::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background-color: #555;
+  border-radius: 50%;
+  margin-bottom: 1px;
+}
+
+.icon-people span::after {
+  content: '';
+  width: 8px;
+  height: 5px;
+  background-color: #555;
+  border-radius: 4px 4px 0 0;
+}
+
+.nav-item.active .icon-people span::before,
+.nav-item.active .icon-people span::after {
+  background-color: white;
+}
+
+/* Documents : mallette */
+.icon-briefcase {
+  width: 16px;
+  height: 13px;
+  background-color: #555;
+  border-radius: 2px;
+  position: relative;
+  margin-top: 3px;
+}
+
+.icon-briefcase::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: 4px;
+  width: 8px;
+  height: 4px;
+  border: 2px solid #555;
+  border-bottom: none;
+  border-radius: 2px 2px 0 0;
+  box-sizing: border-box;
+}
+
+.nav-item.active .icon-briefcase {
+  background-color: white;
+}
+
+.nav-item.active .icon-briefcase::before {
+  border-color: white;
+}
+
+.sidebar-bottom-logo {
+  margin-top: auto;
+  padding: 15px;
+  font-family: 'Georgia', serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ccc;
+}

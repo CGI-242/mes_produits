@@ -1,0 +1,110 @@
+/* ========== DRAWER ========== */
+.compta-drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 110;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.compta-drawer-panel {
+  width: 480px;
+  max-width: 90vw;
+  background: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+  animation: compta-slide-in-right 0.25s ease-out;
+}
+
+@keyframes compta-slide-in-right {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.compta-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+.compta-drawer-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--couleur-texte);
+}
+
+.compta-drawer-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.compta-drawer-close:hover {
+  color: var(--couleur-texte);
+}
+
+.compta-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.compta-drawer-footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+/* ========== FORMULAIRES DRAWER ========== */
+.compta-drawer-form {
+  padding: 16px 20px;
+}
+
+.compta-drawer-section {
+  margin-bottom: 20px;
+}
+
+.compta-drawer-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0 0 12px 0;
+}
+
+.compta-drawer-intro {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.compta-drawer-actions {
+  padding-top: 16px;
+  border-top: 1px solid var(--couleur-bordure);
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

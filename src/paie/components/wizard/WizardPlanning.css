@@ -1,0 +1,103 @@
+/* ========================================
+   PLANNING HEBDOMADAIRE + TAUX
+   ======================================== */
+
+/* --- Planning grid horizontal (style Sage) --- */
+.planning-grid {
+  display: flex;
+  gap: 8px;
+}
+
+.planning-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.planning-col-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.planning-col-select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  background: #fff;
+}
+
+.planning-col-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: right;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.planning-heures-jour {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 13px;
+  color: #374151;
+}
+
+/* --- Ancien layout vertical (compat) --- */
+.planning-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.planning-row:last-child {
+  border-bottom: none;
+}
+
+.planning-jour {
+  width: 80px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.planning-row select,
+.planning-row input {
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.planning-row select {
+  width: 100px;
+}
+
+.planning-row input[type="text"],
+.planning-row input[type="number"] {
+  width: 70px;
+}
+
+/* --- Taux table --- */
+.taux-section {
+  margin-bottom: 20px;
+}
+
+.taux-section h5 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a2b3c;
+  margin: 0 0 8px;
+}

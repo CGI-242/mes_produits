@@ -1,0 +1,286 @@
+/* ========== PAGES FLUX ========== */
+.ae-flux-page {
+  max-width: 1100px;
+}
+
+.ae-flux-page-header {
+  margin-bottom: 16px;
+}
+
+.ae-flux-page-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ae-flux-page-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ae-flux-page-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0;
+}
+
+/* Onglets flux */
+.ae-flux-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--couleur-bordure);
+  margin-bottom: 16px;
+}
+
+.ae-flux-tab {
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--couleur-texte-secondaire);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.ae-flux-tab:hover {
+  color: var(--couleur-texte);
+}
+
+.ae-flux-tab.active {
+  color: var(--couleur-primaire);
+  border-bottom-color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+/* Toolbar flux */
+.ae-flux-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ae-flux-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 360px;
+}
+
+.ae-flux-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ae-flux-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ae-flux-content {
+  min-height: 200px;
+}
+
+/* État vide */
+.ae-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--couleur-texte-secondaire);
+}
+
+.ae-empty-state h3 {
+  font-size: 16px;
+  color: var(--couleur-texte);
+  margin: 16px 0 8px;
+}
+
+.ae-empty-state p {
+  font-size: 13px;
+  margin: 0 0 20px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+/* Badge statut */
+.ae-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Cellules tableau */
+.ae-cell-doc {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ae-cell-motif {
+  color: var(--couleur-texte-secondaire);
+  font-size: 12px;
+}
+
+.ae-cell-actions {
+  display: flex;
+  gap: 4px;
+}
+
+/* Liste activités */
+.ae-activites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ae-activite-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+}
+
+.ae-activite-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #f5f6f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ae-activite-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ae-activite-desc {
+  font-size: 13px;
+  color: var(--couleur-texte);
+}
+
+.ae-activite-meta {
+  font-size: 11px;
+  color: var(--couleur-texte-secondaire);
+}
+
+/* Grille fichiers */
+.ae-files-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.ae-file-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px;
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  cursor: pointer;
+  text-align: center;
+  font-size: 12px;
+  transition: box-shadow 0.15s;
+}
+
+.ae-file-item:hover {
+  box-shadow: var(--ombre-carte);
+}
+
+.ae-file-folder {
+  background: #fef9e7;
+}
+
+.ae-file-size {
+  font-size: 10px;
+  color: var(--couleur-texte-secondaire);
+}
+
+/* Mailboxes */
+.ae-mailboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ae-mailbox-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+}
+
+.ae-mailbox-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ae-mailbox-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #ebf5fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ae-mailbox-label {
+  font-size: 14px;
+  color: var(--couleur-texte);
+  display: block;
+}
+
+.ae-mailbox-desc {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  margin: 2px 0;
+}
+
+.ae-mailbox-email {
+  font-size: 11px;
+  color: var(--couleur-primaire);
+  background: var(--couleur-primaire-light);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+/* Formats grid */
+.ae-formats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}

@@ -1,0 +1,220 @@
+/* ========== ICONES - ACTIONS ========== */
+
+/* ---- Oeil / Voir ---- */
+.cicon-eye {
+  width: 16px;
+  height: 10px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  margin-top: 3px;
+  box-sizing: border-box;
+}
+.cicon-eye::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 4px;
+  height: 4px;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+/* ---- Corbeille / Supprimer ---- */
+.cicon-trash {
+  width: 12px;
+  height: 14px;
+}
+.cicon-trash::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -1px;
+  width: 14px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 1px;
+}
+.cicon-trash::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 1px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid currentColor;
+  border-top: none;
+  border-radius: 0 0 2px 2px;
+  box-sizing: border-box;
+}
+
+/* ---- Coche / Validation ---- */
+.cicon-check {
+  width: 14px;
+  height: 14px;
+}
+.cicon-check::after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 4px;
+  width: 5px;
+  height: 9px;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: rotate(40deg);
+}
+
+/* ---- Crayon / Modifier ---- */
+.cicon-pencil {
+  width: 14px;
+  height: 14px;
+}
+.cicon-pencil::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 8px;
+  height: 11px;
+  border: 2px solid currentColor;
+  border-radius: 1px;
+  box-sizing: border-box;
+  transform: rotate(-30deg);
+  transform-origin: bottom left;
+}
+
+/* ---- Exporter / Telecharger ---- */
+.cicon-export {
+  width: 14px;
+  height: 14px;
+}
+.cicon-export::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 8px;
+  background: currentColor;
+}
+.cicon-export::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 14px;
+  height: 6px;
+  border: 2px solid currentColor;
+  border-top: none;
+  border-radius: 0 0 2px 2px;
+  box-sizing: border-box;
+}
+
+/* ---- Annuler (Undo) ---- */
+.cicon-undo {
+  width: 14px;
+  height: 12px;
+}
+.cicon-undo::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-right: 5px solid currentColor;
+}
+.cicon-undo::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 10px;
+  height: 7px;
+  border: 2px solid currentColor;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  box-sizing: border-box;
+}
+
+/* ---- Retablir (Redo) ---- */
+.cicon-redo {
+  width: 14px;
+  height: 12px;
+}
+.cicon-redo::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 5px solid currentColor;
+}
+.cicon-redo::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 3px;
+  width: 10px;
+  height: 7px;
+  border: 2px solid currentColor;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  box-sizing: border-box;
+}
+
+/* ---- Croix / Fermer ---- */
+.cicon-close {
+  width: 12px;
+  height: 12px;
+}
+.cicon-close::before,
+.cicon-close::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 2px;
+  background: currentColor;
+}
+.cicon-close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.cicon-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* ---- Plus / Ajouter ---- */
+.cicon-plus {
+  width: 12px;
+  height: 12px;
+}
+.cicon-plus::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 2px;
+  background: currentColor;
+}
+.cicon-plus::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 2px;
+  height: 12px;
+  background: currentColor;
+}

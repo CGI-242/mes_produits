@@ -1,0 +1,54 @@
+/* ========================================
+   STEP DEMARRAGE - CARTES ET CHECKLISTS
+   ======================================== */
+
+.step-demarrage-content {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.step-card {
+  flex: 1;
+  background: #f9fafb;
+  border: 1px solid #e2e5ea;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.step-card-icon {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.step-card h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a2b3c;
+  margin: 0 0 10px;
+}
+
+.step-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.step-checklist li {
+  font-size: 13px;
+  color: #4b5563;
+  padding: 5px 0 5px 20px;
+  position: relative;
+}
+
+.step-checklist li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 5px;
+  height: 9px;
+  border-right: 2px solid #00815d;
+  border-bottom: 2px solid #00815d;
+  transform: rotate(40deg);
+}

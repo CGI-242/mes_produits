@@ -1,0 +1,296 @@
+/* ========== MODÈLES D'E-MAIL (split layout) ========== */
+.compta-email-overlay {
+  max-width: 1400px;
+}
+
+.compta-email-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.compta-email-list-panel {
+  width: 280px;
+  border-right: 1px solid var(--couleur-bordure);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.compta-email-list-header {
+  padding: 16px;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.compta-email-list-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.compta-email-list-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.compta-email-add-btn {
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.compta-email-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  margin-top: 10px;
+  background: #fff;
+}
+
+.compta-email-search input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  background: transparent;
+  width: 100%;
+}
+
+.compta-email-list-items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.compta-email-list-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: none;
+  border-bottom: 1px solid #f0f2f5;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.compta-email-list-item:hover {
+  background: #f5f6f7;
+}
+
+.compta-email-list-item.active {
+  background: var(--couleur-primaire-light);
+  border-left: 3px solid var(--couleur-primaire);
+}
+
+.compta-email-list-item strong {
+  font-size: 14px;
+  color: var(--couleur-texte);
+}
+
+.compta-email-list-item span {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+}
+
+.compta-email-list-footer {
+  padding: 10px 16px;
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  border-top: 1px solid var(--couleur-bordure);
+  text-align: center;
+}
+
+/* Détail e-mail */
+.compta-email-detail-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.compta-email-detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+.compta-email-detail-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 4px;
+}
+
+.compta-email-detail-desc {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0;
+}
+
+.compta-email-detail-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.compta-email-detail-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.compta-email-detail-cols {
+  display: flex;
+  gap: 32px;
+}
+
+.compta-email-col-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.compta-email-col-right {
+  flex: 1.2;
+  min-width: 0;
+}
+
+.compta-email-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 12px;
+}
+
+.compta-email-hint {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  margin: 4px 0 0;
+  padding-left: 24px;
+}
+
+.compta-email-default-badge {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px;
+  background: #f0f7f4;
+  border-radius: 6px;
+}
+
+.compta-email-default-badge p {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  margin: 2px 0 0;
+}
+
+.compta-email-editor {
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.compta-email-toolbar {
+  display: flex;
+  gap: 2px;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  background: #fafbfc;
+}
+
+.compta-email-toolbar-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 3px;
+  color: var(--couleur-texte);
+  font-size: 14px;
+  transition: background 0.15s;
+}
+
+.compta-email-toolbar-btn:hover {
+  background: #e8e8e8;
+}
+
+.compta-email-textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  font-family: inherit;
+  resize: vertical;
+  min-height: 180px;
+  box-sizing: border-box;
+}
+
+.compta-email-char-count {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  margin: 4px 0 0;
+}
+
+.compta-email-detail-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 24px;
+  border-top: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+/* Placeholder quand aucun modèle sélectionné */
+.compta-email-placeholder {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--couleur-texte-secondaire);
+}
+
+.compta-email-placeholder-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.compta-email-placeholder-inner {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--couleur-primaire);
+  position: absolute;
+  top: 30%;
+  left: 20%;
+}
+
+.compta-email-placeholder p {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}

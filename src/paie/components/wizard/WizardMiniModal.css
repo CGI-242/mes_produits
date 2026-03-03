@@ -1,0 +1,66 @@
+/* ========================================
+   MINI MODAL (AJOUT BANQUE, CONTACT, ETC.)
+   ======================================== */
+
+.mini-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+}
+
+.mini-modal {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 90vw;
+  max-width: 480px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.mini-modal h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a2b3c;
+  margin: 0 0 16px;
+}
+
+.mini-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.btn-mini-save {
+  padding: 8px 18px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-mini-save:hover {
+  background: #006b4d;
+}
+
+.btn-mini-cancel {
+  padding: 8px 18px;
+  background: #fff;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-mini-cancel:hover {
+  background: #f3f4f6;
+}

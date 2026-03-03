@@ -1,0 +1,592 @@
+/* ========== ENTREPRISE PAGE ========== */
+.entreprise-page {
+  width: 100%;
+}
+
+/* Tabs */
+.entreprise-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  padding: 12px 24px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  font-weight: 500;
+}
+
+.tab-btn:hover {
+  color: #333;
+}
+
+.tab-btn.tab-active {
+  color: #00815d;
+  font-weight: 600;
+}
+
+.tab-btn.tab-active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #00815d;
+  border-radius: 2px 2px 0 0;
+}
+
+/* Annuaire Content */
+.annuaire-content {
+  padding: 0;
+}
+
+.annuaire-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.annuaire-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+/* Add button with dropdown */
+.annuaire-add-wrapper {
+  display: flex;
+  position: relative;
+}
+
+.btn-add-salarie {
+  background-color: #00815d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px 0 0 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-add-salarie:hover {
+  background-color: #006b4d;
+}
+
+.btn-add-dropdown {
+  background-color: #00815d;
+  color: white;
+  border: none;
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 14px;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-add-dropdown:hover {
+  background-color: #006b4d;
+}
+
+.add-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  min-width: 220px;
+  z-index: 200;
+  padding: 8px 0;
+}
+
+.add-dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #1a1a1a;
+  text-align: left;
+}
+
+.add-dropdown-menu button:hover {
+  background-color: #f0f2f5;
+}
+
+/* Filters */
+.filter-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #00815d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.filter-arrow {
+  font-size: 10px;
+}
+
+.filters-panel {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  color: #888;
+  font-size: 14px;
+}
+
+.annuaire-divider {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 10px 0 16px 0;
+}
+
+/* Toolbar */
+.annuaire-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.employee-count {
+  font-size: 14px;
+  color: #555;
+}
+
+.toolbar-right {
+  display: flex;
+  gap: 10px;
+}
+
+.sort-select,
+.view-select {
+  padding: 8px 16px;
+  border: 2px solid #00815d;
+  border-radius: 25px;
+  background: white;
+  color: #00815d;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 30px;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2300815d' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.sort-select:focus,
+.view-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 129, 93, 0.2);
+}
+
+/* Employees Grid */
+.employees-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.employee-card {
+  width: 180px;
+  border: 1px dashed #ccc;
+  border-radius: 12px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.employee-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.employee-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+.employee-name {
+  font-size: 13px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.annuaire-loading {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+/* Tab Placeholder */
+.tab-placeholder {
+  padding: 40px;
+  text-align: center;
+  color: #888;
+}
+
+.tab-placeholder h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* ========== MODALS ========== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+}
+
+/* Add Employee Modal */
+.modal-add-employee h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 24px 0;
+}
+
+.modal-avatar-section {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  margin-bottom: 24px;
+  position: relative;
+  width: fit-content;
+}
+
+.modal-avatar-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.modal-avatar-camera {
+  position: absolute;
+  bottom: 0;
+  right: -8px;
+  width: 28px;
+  height: 28px;
+  background: #00815d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-field input[type="text"],
+.form-field input[type="email"],
+.form-field input[type="date"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #00815d;
+  box-shadow: 0 0 0 2px rgba(0, 129, 93, 0.15);
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #00815d;
+}
+
+.form-checkbox label {
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+.paie-question {
+  font-size: 14px !important;
+  color: #1a1a1a !important;
+}
+
+.paie-hint {
+  font-size: 12px;
+  color: #888;
+  margin: 0 0 8px 0;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: #00815d;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+}
+
+.btn-cancel {
+  background: none;
+  border: none;
+  color: #00815d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+.btn-cancel:hover {
+  text-decoration: underline;
+}
+
+.btn-cancel-outline {
+  background: white;
+  border: 2px solid #00815d;
+  color: #00815d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 24px;
+  border-radius: 25px;
+}
+
+.btn-cancel-outline:hover {
+  background-color: #f0faf5;
+}
+
+.btn-create {
+  background-color: #00815d;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-create:hover {
+  background-color: #006b4d;
+}
+
+/* Import Modal */
+.modal-import {
+  max-width: 650px;
+}
+
+.modal-import-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.modal-import-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.modal-close-x {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.modal-close-x:hover {
+  color: #1a1a1a;
+}
+
+.import-instructions {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.import-illustration {
+  flex-shrink: 0;
+}
+
+.import-steps strong {
+  font-size: 14px;
+  color: #1a1a1a;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.import-steps p {
+  font-size: 13px;
+  color: #555;
+  margin: 0 0 8px 0;
+}
+
+.import-steps ol {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #555;
+}
+
+.import-steps ol li {
+  margin-bottom: 4px;
+}
+
+.import-steps a {
+  color: #00815d;
+  text-decoration: none;
+}
+
+.import-steps a:hover {
+  text-decoration: underline;
+}
+
+.import-upload-section {
+  margin-bottom: 10px;
+}
+
+.upload-label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.upload-zone {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: border-color 0.2s;
+}
+
+.upload-zone.drag-active {
+  border-color: #00815d;
+  background-color: #f0faf5;
+}
+
+.btn-select-file {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-select-file:hover {
+  background-color: #1a1a1a;
+}
+
+.upload-hint {
+  font-size: 13px;
+  color: #888;
+}

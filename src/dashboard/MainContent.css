@@ -1,0 +1,267 @@
+/* ========== MAIN CONTENT ========== */
+.dashboard-main {
+  flex: 1;
+  padding: 20px 30px;
+  overflow-y: auto;
+}
+
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.main-header h1 {
+  font-size: 22px;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin: 0;
+}
+
+.settings-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #666;
+}
+
+.main-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+}
+
+/* Welcome Banner */
+.welcome-banner {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 120px;
+}
+
+.welcome-text h3 {
+  font-size: 18px;
+  margin: 0 0 8px 0;
+}
+
+.welcome-text p {
+  font-size: 14px;
+  color: #ccc;
+  margin: 0;
+}
+
+.close-banner {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Section Cards */
+.section-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.section-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 15px 0;
+}
+
+.action-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.action-links li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.link-icon {
+  font-size: 16px;
+  width: 20px;
+  text-align: center;
+}
+
+.link-icon.edit { color: #00815d; }
+.link-icon.user { color: #00815d; }
+.link-icon.pay { color: #00815d; }
+.link-icon.mobile { color: #3498db; }
+.link-icon.help { color: #00815d; }
+
+.action-links a {
+  color: #00815d;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.action-links a:hover {
+  text-decoration: underline;
+}
+
+/* Paie Section */
+.paie-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.paie-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.paie-icon {
+  font-size: 18px;
+}
+
+.paie-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-green {
+  background-color: #00815d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-green:hover {
+  background-color: #006b4d;
+}
+
+.btn-outline {
+  background: white;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-outline:hover {
+  background-color: #f0f2f5;
+}
+
+.paie-empty {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+}
+
+.paie-empty strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.paie-empty p {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+/* Taches */
+.taches-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.taches-icon {
+  font-size: 16px;
+}
+
+.taches-empty {
+  text-align: center;
+  color: #888;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* Right Sidebar */
+.anniversaires {
+  background: white;
+}
+
+.anniversaires-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.anniversaires-header strong {
+  flex: 1;
+  font-size: 15px;
+}
+
+.settings-small {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #00815d;
+}
+
+.anniversaires-empty {
+  color: #888;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 900px) {
+  .main-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 60px;
+  }
+
+  .sidebar-search {
+    display: none;
+  }
+
+  .nav-item span:not(.nav-icon) {
+    display: none;
+  }
+}

@@ -1,0 +1,86 @@
+/* ========== PARAMÈTRES ========== */
+.ae-parametres {
+  max-width: 1000px;
+}
+
+.ae-parametres-header {
+  margin-bottom: 20px;
+}
+
+.ae-parametres-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0;
+}
+
+.ae-parametres-body {
+  display: flex;
+  gap: 24px;
+}
+
+.ae-parametres-nav {
+  width: 220px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ae-parametres-tab {
+  padding: 10px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  text-align: left;
+  border-radius: var(--rayon-bordure);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.ae-parametres-tab:hover {
+  background: #f5f6f7;
+  color: var(--couleur-texte);
+}
+
+.ae-parametres-tab.active {
+  background: var(--couleur-primaire-light);
+  color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+.ae-parametres-content {
+  flex: 1;
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 24px;
+}
+
+.ae-param-section {
+  max-width: 680px;
+}
+
+.ae-param-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 4px 0;
+}
+
+.ae-param-desc {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+}
+
+.ae-param-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 20px 0 10px 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--couleur-bordure);
+}

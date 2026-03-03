@@ -1,0 +1,52 @@
+/* ========== ICONES CSS - BASE + VARIANTES ========== */
+
+/* Classe de base */
+.cicon {
+  display: inline-block;
+  position: relative;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+/* ========== VARIANTES DE COULEUR ========== */
+.cicon-green { color: var(--couleur-primaire); }
+.cicon-white { color: white; }
+.cicon-gray { color: #555; }
+.cicon-red { color: #cc3333; }
+
+/* ========== TAILLES ========== */
+.cicon-sm { transform: scale(0.8); }
+.cicon-lg { transform: scale(1.3); }
+
+/* ========== CONTEXTES SPECIAUX ========== */
+.action-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+  color: #555;
+}
+
+.document-carte-icone .cicon { color: #555; }
+.upload-zone-check .cicon { color: var(--couleur-primaire); }
+
+.wizard-section-icone {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 6px;
+  color: #555;
+}
+
+.wizard-champ-icone {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 6px;
+  color: #555;
+}
+
+.rapport-btn-exporter .cicon,
+.rapport-exporter-lien .cicon {
+  color: inherit;
+}

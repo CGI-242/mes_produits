@@ -1,0 +1,286 @@
+/* ========== DOCUMENTS : Breadcrumb, categories, tableau, pagination ========== */
+
+/* Breadcrumb */
+.docs-breadcrumb {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 24px 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.docs-breadcrumb-lien {
+  color: #555;
+  cursor: pointer;
+}
+
+.docs-breadcrumb-lien:hover {
+  color: #00815d;
+  text-decoration: underline;
+}
+
+.docs-breadcrumb-sep {
+  color: #999;
+  font-weight: 400;
+}
+
+.docs-sous-titre {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 20px 0 12px 0;
+}
+
+/* Categories liste */
+.docs-categories-liste {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+}
+
+.docs-categorie-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.docs-categorie-item:hover {
+  background-color: #f5f6f7;
+}
+
+.docs-categorie-item + .docs-categorie-item {
+  border-top: 1px solid #e0e0e0;
+}
+
+.docs-categorie-gauche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.docs-categorie-icone {
+  font-size: 20px;
+}
+
+.docs-categorie-fleche {
+  font-size: 22px;
+  color: #999;
+}
+
+/* Filtre badge */
+.docs-filtre-bar {
+  margin-bottom: 16px;
+}
+
+.docs-filtre-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #00815d;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.docs-filtre-chevron {
+  font-size: 10px;
+}
+
+/* Tableau documents */
+.docs-tableau {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.docs-tableau thead {
+  background-color: #f5f6f7;
+}
+
+.docs-tableau th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.docs-tableau td {
+  padding: 14px 14px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.docs-tableau tbody tr:hover {
+  background-color: #fafafa;
+}
+
+/* Cellule fichier */
+.docs-fichier-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.docs-fichier-icone {
+  font-size: 18px;
+  color: #999;
+}
+
+.docs-fichier-lien {
+  color: #00815d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.docs-fichier-lien:hover {
+  text-decoration: underline;
+}
+
+/* Liens verts */
+.docs-lien-vert {
+  color: #00815d;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.docs-lien-vert:hover {
+  text-decoration: underline;
+}
+
+/* Statut */
+.docs-statut {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Badge expiration */
+.docs-expiration-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* Actions cell */
+.docs-actions-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.docs-btn-voir {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #666;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.docs-btn-voir:hover {
+  color: #00815d;
+}
+
+/* Dropdown actions */
+.docs-actions-dropdown-wrap {
+  position: relative;
+}
+
+.docs-btn-actions {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #00815d;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.docs-btn-actions:hover {
+  background-color: #f0faf5;
+}
+
+.docs-actions-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  z-index: 100;
+  min-width: 140px;
+  padding: 4px 0;
+}
+
+.docs-action-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  text-align: left;
+}
+
+.docs-action-item:hover {
+  background-color: #f5f6f7;
+}
+
+/* Pagination */
+.docs-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 0;
+  margin-top: 8px;
+}
+
+.docs-page-lien {
+  color: #00815d;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.docs-page-lien:hover {
+  color: #006b4d;
+}
+
+.docs-page-actif {
+  font-size: 13px;
+  color: #333;
+  font-weight: 600;
+}

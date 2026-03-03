@@ -1,0 +1,5 @@
+JournalCode*;Date*;AccountCode*;Label*;Debit;Credit;Reference;DocumentDate;ThirdPartyCode;Currency
+[Code journal] Obligatoire;[Date écriture] Obligatoire (JJ/MM/AAAA);[Code compte] Obligatoire;[Libellé] Obligatoire;[Montant débit];[Montant crédit];[Référence];[Date du document] (JJ/MM/AAAA);[Code tiers];[Devise]
+OD;18/02/2026;101000;Capital;0,00;1 000,00;;;; EUR
+OD;18/02/2026;101100;Capital;1 000,00;0,00;;;;EUR
+<Insérer des données à partir de cette ligne>;;;;;;;;;

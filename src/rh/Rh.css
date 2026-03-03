@@ -1,0 +1,34 @@
+.rh-container {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.rh-container h2 {
+  color: #2c3e50;
+  border-bottom: 3px solid #e67e22;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.rh-container .en-cours {
+  text-align: center;
+  padding: 40px;
+  background-color: #fef5e7;
+  border-radius: 8px;
+}
+
+.rh-container .badge {
+  background-color: #e67e22;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.rh-container .en-cours p {
+  margin-top: 20px;
+  color: #7f8c8d;
+  font-size: 16px;
+}

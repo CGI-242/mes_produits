@@ -1,0 +1,51 @@
+/* ========== FACTURE VENTE ========== */
+.compta-facture-layout {
+  max-width: 1100px;
+}
+
+.compta-facture-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.compta-facture-section {
+  margin-bottom: 20px;
+}
+
+.compta-facture-totals {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.compta-totals-block {
+  width: 280px;
+  flex-shrink: 0;
+  background: #f9f9fb;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 14px 18px;
+}
+
+.compta-total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 13px;
+  color: var(--couleur-texte);
+}
+
+.compta-total-ttc {
+  border-top: 2px solid var(--couleur-primaire);
+  padding-top: 8px;
+  margin-top: 4px;
+  font-size: 15px;
+  color: var(--couleur-primaire);
+}
+
+.compta-cell-amount {
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}

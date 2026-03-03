@@ -1,0 +1,111 @@
+/* ========================================
+   TOGGLE SWITCH WIZARD — Style Sage Paie
+   ======================================== */
+
+/* Ancien toggle simple (garde pour compat) */
+.wizard-toggle {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+}
+
+.wizard-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.wizard-toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #d1d5db;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+
+.wizard-toggle-slider::before {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 2px;
+  bottom: 2px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.wizard-toggle input:checked + .wizard-toggle-slider {
+  background: #00815d;
+}
+
+.wizard-toggle input:checked + .wizard-toggle-slider::before {
+  transform: translateX(16px);
+}
+
+/* ========================================
+   Toggle Sage (avec texte NON/OUI)
+   ======================================== */
+
+.wizard-toggle-sage {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.wizard-toggle-sage input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.wizard-toggle-sage-track {
+  display: flex;
+  align-items: center;
+  width: 56px;
+  height: 26px;
+  background: #6b7280;
+  border-radius: 13px;
+  padding: 0 4px;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.wizard-toggle-sage input:checked + .wizard-toggle-sage-track {
+  background: #00815d;
+}
+
+.wizard-toggle-sage-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  user-select: none;
+  z-index: 1;
+  width: 100%;
+  text-align: center;
+  padding-left: 14px;
+}
+
+.wizard-toggle-sage input:checked + .wizard-toggle-sage-track .wizard-toggle-sage-label {
+  padding-left: 0;
+  padding-right: 14px;
+}
+
+.wizard-toggle-sage-thumb {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  transition: left 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.wizard-toggle-sage input:checked + .wizard-toggle-sage-track .wizard-toggle-sage-thumb {
+  left: 33px;
+}

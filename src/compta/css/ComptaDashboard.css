@@ -1,0 +1,267 @@
+/* ========== DASHBOARD COMPTA ========== */
+.compta-dashboard {
+  max-width: 960px;
+}
+
+.compta-dashboard-header {
+  margin-bottom: 20px;
+}
+
+.compta-dashboard-greeting {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 4px 0;
+}
+
+.compta-dashboard-subtitle {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0;
+}
+
+/* Onglets */
+.compta-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--couleur-bordure);
+  margin-bottom: 20px;
+}
+
+.compta-tabs-list {
+  display: flex;
+  gap: 0;
+}
+
+.compta-tab {
+  padding: 10px 18px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--couleur-texte-secondaire);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.compta-tab:hover {
+  color: var(--couleur-texte);
+}
+
+.compta-tab.active {
+  color: var(--couleur-primaire);
+  border-bottom-color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+.compta-toggle-premiers-pas {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  cursor: pointer;
+}
+
+.compta-toggle-premiers-pas input {
+  accent-color: var(--couleur-primaire);
+}
+
+/* Banniere progres */
+.compta-progress-banner {
+  background: var(--couleur-primaire-light);
+  border: 1px solid var(--couleur-primaire);
+  border-radius: var(--rayon-bordure);
+  padding: 14px 18px;
+  margin-bottom: 20px;
+}
+
+.compta-progress-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.compta-progress-text {
+  font-size: 13px;
+  color: var(--couleur-texte);
+}
+
+.compta-progress-bar {
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.compta-progress-fill {
+  height: 100%;
+  background: var(--couleur-primaire);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Grille cartes */
+.compta-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.compta-action-card {
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+
+.compta-action-card:hover {
+  box-shadow: var(--ombre-carte);
+}
+
+.compta-action-card.completed {
+  opacity: 0.7;
+}
+
+.compta-card-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--couleur-primaire-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.compta-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 6px 0;
+}
+
+.compta-card-desc {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  line-height: 1.5;
+  margin: 0 0 14px 0;
+  flex: 1;
+}
+
+.compta-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: var(--couleur-primaire);
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  align-self: flex-start;
+}
+
+.compta-card-btn:hover {
+  background: var(--couleur-primaire-hover);
+}
+
+/* Placeholder onglets */
+.compta-tab-content {
+  padding: 20px 0;
+}
+
+.compta-tab-placeholder {
+  text-align: center;
+  color: var(--couleur-texte-secondaire);
+  padding: 40px 0;
+}
+
+.compta-tab-placeholder h3 {
+  font-size: 16px;
+  color: var(--couleur-texte);
+  margin: 12px 0 6px;
+}
+
+.compta-tab-placeholder p {
+  font-size: 13px;
+}
+
+/* Grille cartes documents (onglet Ventes et achats) */
+.compta-doc-cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.compta-doc-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--couleur-fond-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 16px 20px;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.compta-doc-card:hover {
+  box-shadow: var(--ombre-carte);
+  border-color: #ccc;
+}
+
+.compta-doc-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.compta-doc-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.compta-doc-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 2px 0;
+}
+
+.compta-doc-card-desc {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0;
+}
+
+.compta-doc-card-btn {
+  padding: 7px 16px;
+  border: 1px solid;
+  border-radius: 4px;
+  background: white;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+  flex-shrink: 0;
+}
+
+.compta-doc-card-btn:hover {
+  filter: brightness(0.95);
+  background: #f5f5f5;
+}

@@ -1,0 +1,522 @@
+/* ========== RAPPORTS PAGE LAYOUT ========== */
+
+.rapports-page {
+  display: flex;
+  height: 100%;
+  min-height: calc(100vh - 56px);
+}
+
+/* ---- Sous-sidebar ---- */
+.rapports-sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: #f5f5f5;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.rapports-sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 16px;
+  background: #00815d;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.rapports-sidebar-icone {
+  font-size: 16px;
+}
+
+.rapports-sidebar-chevron {
+  margin-left: auto;
+  font-size: 10px;
+}
+
+/* Nav items */
+.rapports-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+}
+
+.rapports-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px 10px 24px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.15s;
+}
+
+.rapports-nav-item:hover {
+  background: #eaeaea;
+}
+
+.rapports-nav-active {
+  background: #00815d !important;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 1px 8px;
+  padding-left: 16px;
+}
+
+.rapports-nav-fleche {
+  font-size: 10px;
+  margin-right: 2px;
+}
+
+.rapports-nav-fleche-droite {
+  margin-left: auto;
+  font-size: 16px;
+}
+
+/* Sections (Données, Accueil, Journaux) */
+.rapports-sidebar-section {
+  border-top: 1px solid #e0e0e0;
+}
+
+.rapports-section-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+}
+
+.rapports-section-toggle:hover {
+  background: #eaeaea;
+}
+
+.rapports-section-icone {
+  font-size: 14px;
+}
+
+/* ---- Contenu principal ---- */
+.rapports-contenu-principal {
+  flex: 1;
+  overflow-y: auto;
+  background: #f0f0f0;
+  padding: 0;
+}
+
+.rapport-contenu {
+  padding: 32px 40px;
+  max-width: 1100px;
+}
+
+.rapport-titre {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+}
+
+.rapport-sous-titre {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.rapport-sous-section-titre {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 32px 0 16px 0;
+}
+
+/* ---- KPI Grid ---- */
+.rapport-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.rapport-kpi-carte {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.rapport-kpi-carte-large {
+  grid-column: span 1;
+}
+
+.rapport-kpi-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.rapport-kpi-label-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.rapport-kpi-valeur {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.rapport-kpi-valeur-inline {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.rapport-kpi-sous {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.rapport-kpi-detail {
+  color: #888;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.rapport-kpi-trend-up {
+  color: #00815d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ---- Carte pleine largeur ---- */
+.rapport-carte-pleine {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+/* ---- Charts ---- */
+.rapport-chart-placeholder {
+  padding: 10px 0;
+}
+
+.rapport-chart-box {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.rapport-chart-legende {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #555;
+}
+
+.rapport-legende-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.rapport-genre-legende {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+  margin-top: 8px;
+}
+
+.rapport-genre-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* ---- Filtres ---- */
+.rapport-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.rapport-filtre-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rapport-filtre-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+}
+
+.rapport-filtre-select {
+  padding: 8px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 13px;
+  background: white;
+  cursor: pointer;
+  min-width: 140px;
+}
+
+.rapport-filtre-btn {
+  padding: 8px 16px;
+  border: 1px solid #d0d0d0;
+  border-radius: 20px;
+  font-size: 13px;
+  background: white;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.rapport-filtre-btn:hover {
+  border-color: #999;
+}
+
+/* Avancé toggle */
+.rapport-avance-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.rapport-chevron {
+  font-size: 14px;
+  color: #888;
+}
+
+/* ---- Statut + Export row ---- */
+.rapport-statut-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.rapport-btn-exporter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border: 2px solid #00815d;
+  border-radius: 6px;
+  background: white;
+  color: #00815d;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.rapport-btn-exporter:hover {
+  background: #f0faf5;
+}
+
+/* ---- Tableau ---- */
+.rapport-tableau-wrap {
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+
+.rapport-tableau {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.rapport-tableau thead th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.rapport-tableau tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.rapport-tableau tbody tr:hover {
+  background: #fafafa;
+}
+
+.rapport-tableau tbody td {
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #333;
+  white-space: nowrap;
+}
+
+.rapport-employe-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rapport-employe-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+  flex-shrink: 0;
+}
+
+/* ---- Pagination ---- */
+.rapport-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.rapport-pagination button {
+  background: none;
+  border: none;
+  color: #00815d;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.rapport-pagination button:disabled {
+  color: #bbb;
+  cursor: default;
+  text-decoration: none;
+}
+
+.rapport-page-input {
+  width: 40px;
+  padding: 4px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ---- Zone vide ---- */
+.rapport-zone-vide {
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+
+/* ---- Exporter lien ---- */
+.rapport-exporter-lien {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #00815d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+.rapport-exporter-lien:hover {
+  text-decoration: underline;
+}
+
+/* ---- Segment (Rémunération) ---- */
+.rapport-segment-box {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.rapport-segment-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.rapport-segment-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.rapport-segment-criteres {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.rapport-btn-ajouter-segment {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border: 2px solid #00815d;
+  border-radius: 6px;
+  background: white;
+  color: #00815d;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.rapport-btn-ajouter-segment:hover {
+  background: #f0faf5;
+}

@@ -1,0 +1,27 @@
+/* ========== LAYOUT PRINCIPAL AUTOMATISATION ========== */
+.ae-layout {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+}
+
+.ae-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  background: var(--couleur-fond);
+}
+
+.ae-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.ae-page-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0;
+}

@@ -1,0 +1,78 @@
+/* ========================================
+   WIZARD FOOTER + BOUTONS
+   ======================================== */
+
+.wizard-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-top: 1px solid #e2e5ea;
+  background: #fafbfc;
+}
+
+.wizard-footer-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wizard-error-count {
+  font-size: 12px;
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.wizard-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-wizard-save {
+  padding: 8px 20px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-save:hover {
+  background: #006b4d;
+}
+
+.btn-wizard-cancel {
+  padding: 8px 20px;
+  background: #fff;
+  color: #00815d;
+  border: 1px solid #00815d;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-cancel:hover {
+  background: #ecfdf5;
+}
+
+.btn-wizard-next {
+  padding: 8px 20px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-next:hover {
+  background: #006b4d;
+}

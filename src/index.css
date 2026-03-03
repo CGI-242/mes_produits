@@ -1,0 +1,43 @@
+:root {
+  --couleur-primaire: #00815d;
+  --couleur-primaire-hover: #006b4d;
+  --couleur-primaire-light: rgba(0, 129, 93, 0.08);
+  --couleur-sidebar: #1a3a4a;
+  --couleur-texte: #333;
+  --couleur-texte-secondaire: #888;
+  --couleur-bordure: #e0e0e0;
+  --couleur-fond: #f5f5f5;
+  --couleur-fond-carte: #fff;
+  --couleur-danger: #e74c3c;
+  --couleur-succes: #27ae60;
+  --rayon-bordure: 6px;
+  --ombre-carte: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* Couleurs paie */
+  --couleur-table-header: #1a3c34;
+  --couleur-table-header-border: #145a3a;
+  --couleur-texte-dark: #374151;
+  --couleur-texte-slate: #334155;
+  --couleur-texte-muted: #64748b;
+  --couleur-texte-placeholder: #9ca3af;
+  --couleur-bordure-light: #e2e8f0;
+  --couleur-fond-filter: #f9fafb;
+  --couleur-badge-succes-bg: #dcfce7;
+  --couleur-badge-succes-texte: #166534;
+  --couleur-warning: #f59e0b;
+  --couleur-selected-row: #f0fdf4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+  color: #333;
+}

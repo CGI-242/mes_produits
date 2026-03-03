@@ -1,0 +1,271 @@
+/* ========================================
+   WIZARD MODAL - ETABLISSEMENT
+   ======================================== */
+
+.wizard-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.wizard-modal {
+  background: #fff;
+  border-radius: 12px;
+  width: 95vw;
+  max-width: 960px;
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.wizard-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e5ea;
+}
+
+.wizard-modal-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a2b3c;
+  margin: 0;
+}
+
+.wizard-close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #f3f4f6;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.wizard-close-btn:hover {
+  background: #e5e7eb;
+}
+
+/* Choix initial DSN / Formulaire */
+.wizard-choice {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 24px;
+}
+
+.wizard-choice p {
+  font-size: 13px;
+  color: #6b7280;
+  text-align: center;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.wizard-choice-btns {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-choice {
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 2px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+}
+
+.btn-choice:hover {
+  border-color: #00815d;
+  color: #00815d;
+}
+
+.btn-choice.primary {
+  background: #00815d;
+  color: #fff;
+  border-color: #00815d;
+}
+
+.btn-choice.primary:hover {
+  background: #006b4d;
+}
+
+/* Layout wizard (sidebar + content) */
+.wizard-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* --- Wizard sidebar navigation --- */
+.wizard-sidebar {
+  width: 220px;
+  background: #fafbfc;
+  border-right: 1px solid #e2e5ea;
+  padding: 12px 8px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.wizard-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #6b7280;
+  width: 100%;
+  text-align: left;
+  transition: background 0.15s;
+  font-weight: 500;
+}
+
+.wizard-nav-item:hover {
+  background: #f3f4f6;
+}
+
+.wizard-nav-item.active {
+  background: #ecfdf5;
+  color: #00815d;
+  font-weight: 600;
+}
+
+.wizard-nav-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  flex-shrink: 0;
+  background: #e5e7eb;
+  color: #9ca3af;
+}
+
+.wizard-nav-item.active .wizard-nav-icon {
+  background: #00815d;
+  color: #fff;
+}
+
+.wizard-nav-item.done .wizard-nav-icon {
+  background: #00815d;
+  color: #fff;
+}
+
+.wizard-nav-item.warning .wizard-nav-icon {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.wizard-nav-item.error .wizard-nav-icon {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* --- Wizard contenu etape --- */
+.wizard-step-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+/* --- Wizard barre de bas de page --- */
+.wizard-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-top: 1px solid #e2e5ea;
+  background: #fafbfc;
+}
+
+.wizard-footer-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wizard-error-count {
+  font-size: 12px;
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.wizard-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-wizard-save {
+  padding: 8px 20px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-save:hover {
+  background: #006b4d;
+}
+
+.btn-wizard-cancel {
+  padding: 8px 20px;
+  background: #fff;
+  color: #00815d;
+  border: 1px solid #00815d;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-cancel:hover {
+  background: #ecfdf5;
+}
+
+.btn-wizard-next {
+  padding: 8px 20px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-wizard-next:hover {
+  background: #006b4d;
+}

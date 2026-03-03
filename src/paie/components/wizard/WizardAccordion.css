@@ -1,0 +1,65 @@
+/* ========================================
+   ACCORDEON WIZARD
+   ======================================== */
+
+.wizard-accordion {
+  border: 1px solid #e2e5ea;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.wizard-accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #fafbfc;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  transition: background 0.15s;
+}
+
+.wizard-accordion-header:hover {
+  background: #f3f4f6;
+}
+
+.wizard-accordion-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.wizard-accordion-badge.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.wizard-accordion-badge.ok {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.wizard-accordion-arrow {
+  font-size: 14px;
+  color: #9ca3af;
+  transition: transform 0.2s;
+}
+
+.wizard-accordion-arrow.open {
+  transform: rotate(180deg);
+}
+
+.wizard-accordion-body {
+  padding: 14px;
+  border-top: 1px solid #e2e5ea;
+}

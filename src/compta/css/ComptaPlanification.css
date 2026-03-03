@@ -1,0 +1,41 @@
+/* ========== PLANIFICATION FACTURE DRAWER ========== */
+.compta-planif-info {
+  background: #f0f7f4;
+  border: 1px solid #c6e4d6;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+
+.compta-planif-info-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.compta-planif-info-header strong {
+  font-size: 14px;
+  color: var(--couleur-primaire);
+}
+
+.compta-planif-info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--couleur-primaire);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.compta-planif-info p {
+  font-size: 13px;
+  color: var(--couleur-texte);
+  margin: 0;
+  line-height: 1.5;
+}

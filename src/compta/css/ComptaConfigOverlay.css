@@ -1,0 +1,76 @@
+/* ========== CONFIG OVERLAY (Ventes et achats, Articles et services) ========== */
+.compta-config-overlay {
+  max-width: 960px;
+}
+
+.compta-overlay-subtitle {
+  font-size: 14px;
+  color: var(--couleur-texte-secondaire);
+  margin: 4px 0 0;
+}
+
+.compta-overlay-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  color: var(--couleur-texte-secondaire);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.compta-overlay-close:hover {
+  color: var(--couleur-texte);
+}
+
+.compta-overlay-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.compta-overlay-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 24px;
+  border-top: 1px solid var(--couleur-bordure);
+  flex-shrink: 0;
+}
+
+.compta-config-form-section {
+  margin-bottom: 28px;
+}
+
+.compta-config-form-section:last-child {
+  margin-bottom: 0;
+}
+
+.compta-config-form-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 12px;
+}
+
+.compta-config-form-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  margin: 0 0 6px;
+}
+
+.compta-config-form-card {
+  background: #fff;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.compta-config-form-desc {
+  font-size: 13px;
+  color: var(--couleur-texte-secondaire);
+  margin: 0 0 16px;
+}

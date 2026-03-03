@@ -1,0 +1,127 @@
+/* ========== SIDEBAR COMPTA ========== */
+.compta-sidebar {
+  width: 200px;
+  background-color: #fff;
+  border-right: 1px solid var(--couleur-bordure);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: width 0.2s;
+  flex-shrink: 0;
+}
+
+.compta-sidebar.collapsed {
+  width: 56px;
+}
+
+.compta-sidebar-header {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--couleur-bordure);
+  min-height: 20px;
+}
+
+.compta-sidebar-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--couleur-texte);
+}
+
+.compta-sidebar-toggle {
+  position: absolute;
+  right: -14px;
+  top: 60px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--couleur-primaire);
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s;
+}
+
+.compta-sidebar-toggle:hover {
+  background: var(--couleur-primaire-hover);
+}
+
+.compta-sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 6px;
+  gap: 1px;
+}
+
+.compta-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--couleur-texte);
+  border-radius: 6px;
+  text-align: left;
+  width: 100%;
+  transition: background-color 0.15s;
+}
+
+.compta-nav-item:hover {
+  background-color: #f0f2f5;
+}
+
+.compta-nav-item.active {
+  background-color: var(--couleur-primaire);
+  color: white;
+}
+
+.compta-nav-item.active .cicon {
+  color: white;
+}
+
+.compta-nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  flex-shrink: 0;
+}
+
+.compta-nav-label {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.compta-nav-arrow {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.compta-sidebar.collapsed .compta-nav-label,
+.compta-sidebar.collapsed .compta-nav-arrow {
+  display: none;
+}
+
+.compta-sidebar-bottom {
+  margin-top: auto;
+  padding: 14px;
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.compta-sidebar-bottom .logo-m {
+  font-size: 26px;
+}

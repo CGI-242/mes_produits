@@ -1,0 +1,144 @@
+/* ========== APERÇU DOCUMENT ========== */
+.compta-doc-preview {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.compta-doc-page {
+  width: 400px;
+  min-height: 560px;
+  background: white;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.compta-doc-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.compta-doc-logo-area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compta-doc-logo-placeholder {
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.compta-doc-logo-size-petit {
+  width: 40px;
+  height: 24px;
+}
+
+.compta-doc-logo-size-moyen {
+  width: 60px;
+  height: 36px;
+}
+
+.compta-doc-logo-size-grand {
+  width: 80px;
+  height: 48px;
+}
+
+.compta-doc-company {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+}
+
+.compta-doc-dest {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+}
+
+.compta-doc-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.compta-doc-infos {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 9px;
+  color: #666;
+}
+
+.compta-doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+  font-size: 9px;
+}
+
+.compta-doc-table th {
+  padding: 4px 6px;
+  text-align: left;
+  font-size: 8px;
+}
+
+.compta-doc-table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.compta-doc-totals {
+  margin-left: auto;
+  width: 160px;
+}
+
+.compta-doc-total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  font-size: 9px;
+}
+
+.compta-doc-total-ttc {
+  border-top: 1px solid #333;
+  padding-top: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.compta-doc-mentions {
+  font-size: 8px;
+  margin-top: 12px;
+  padding: 6px;
+  background: #f9f9fb;
+  border-radius: 3px;
+}
+
+.compta-doc-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+  font-size: 8px;
+  color: #999;
+  text-align: center;
+}
+
+.compta-doc-footer p {
+  margin: 2px 0;
+}

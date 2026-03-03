@@ -1,0 +1,165 @@
+/* ========== PREFERENCES DOCUMENTS ========== */
+.compta-prefs-layout {
+  max-width: 1400px;
+}
+
+.compta-prefs-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.compta-prefs-left {
+  width: 420px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  border-right: 1px solid var(--couleur-bordure);
+  padding: 16px;
+}
+
+.compta-prefs-right {
+  flex: 1;
+  overflow-y: auto;
+  background: #f9f9fb;
+  display: flex;
+  flex-direction: column;
+}
+
+.compta-prefs-preview-header {
+  padding: 12px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--couleur-texte-secondaire);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+/* Accordions */
+.compta-accordion {
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.compta-accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--couleur-texte);
+  transition: background-color 0.15s;
+}
+
+.compta-accordion-header:hover {
+  background: #f0f2f5;
+}
+
+.compta-accordion-header.expanded {
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.compta-accordion-body {
+  padding: 16px;
+}
+
+.compta-pref-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sous-onglets */
+.compta-subtabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--couleur-bordure);
+  margin-bottom: 12px;
+}
+
+.compta-subtab {
+  padding: 8px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.compta-subtab.active {
+  color: var(--couleur-primaire);
+  border-bottom-color: var(--couleur-primaire);
+  font-weight: 600;
+}
+
+.compta-pref-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Upload zone */
+.compta-upload-zone {
+  border: 2px dashed var(--couleur-bordure);
+  border-radius: var(--rayon-bordure);
+  padding: 24px;
+  text-align: center;
+  color: var(--couleur-texte-secondaire);
+  font-size: 12px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+
+.compta-upload-zone:hover {
+  border-color: var(--couleur-primaire);
+}
+
+.compta-upload-zone-sm {
+  padding: 14px;
+}
+
+.compta-upload-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Color picker */
+.compta-color-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.compta-color-picker input[type="color"] {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 4px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.compta-color-picker span {
+  font-size: 12px;
+  color: var(--couleur-texte-secondaire);
+  font-family: monospace;
+}

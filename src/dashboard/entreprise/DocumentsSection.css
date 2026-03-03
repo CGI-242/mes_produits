@@ -1,0 +1,221 @@
+/* ========== SECTION DOCUMENTS ========== */
+.documents-actions-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.btn-telecharger-doc {
+  background-color: #00815d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-telecharger-doc:hover {
+  background-color: #006b4d;
+}
+
+.btn-creer-doc-signer {
+  background: white;
+  color: #00815d;
+  border: 2px solid #00815d;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-creer-doc-signer:hover {
+  background-color: #f0faf5;
+}
+
+.documents-vide {
+  text-align: center;
+  padding: 40px 20px;
+  color: #888;
+}
+
+.documents-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.document-carte {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.document-carte-icone {
+  width: 36px;
+  height: 36px;
+  background-color: #e8f0fe;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.document-carte-info {
+  flex: 1;
+}
+
+.document-carte-info strong {
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.document-carte-info p {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 0;
+}
+
+.document-carte-meta {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Modal document */
+.modal-document {
+  max-width: 650px;
+}
+
+.upload-zone-doc {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.upload-zone-doc:hover {
+  border-color: #00815d;
+}
+
+.upload-zone-ok {
+  border-color: #00815d;
+  background-color: #f0faf5;
+}
+
+.upload-zone-check {
+  display: block;
+  font-size: 36px;
+  color: #00815d;
+  margin-bottom: 8px;
+}
+
+.upload-zone-label {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.upload-zone-icone {
+  font-size: 24px;
+  color: #00815d;
+}
+
+.upload-zone-lien {
+  color: #00815d;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.upload-fichier-nom {
+  font-size: 13px;
+  color: #333;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.upload-zone-info {
+  font-size: 12px;
+  color: #999;
+  margin-top: 6px;
+}
+
+.doc-partage-radios {
+  flex-wrap: wrap;
+}
+
+.doc-checkboxes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.doc-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.doc-checkbox input[type="checkbox"] {
+  accent-color: #00815d;
+  width: 16px;
+  height: 16px;
+}
+
+.doc-options {
+  margin-bottom: 20px;
+}
+
+.modal-doc-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.btn-modal-fermer {
+  background: none;
+  border: none;
+  color: #00815d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+.btn-modal-fermer:hover {
+  text-decoration: underline;
+}
+
+.btn-modal-telecharger {
+  background-color: #e0e0e0;
+  color: #666;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-modal-telecharger:not(:disabled) {
+  background-color: #00815d;
+  color: white;
+}
+
+.btn-modal-telecharger:not(:disabled):hover {
+  background-color: #006b4d;
+}

@@ -1,0 +1,4 @@
+Code*;Name*;Type*;Contact;Email;Phone;Address;City;PostalCode;Country;SIRET;TVAIntra;PaymentCondition;PaymentMode;AccountCode;Deactivated
+[Code] Obligatoire;[Raison sociale] Obligatoire;[Type] Obligatoire (Client/Fournisseur);[Contact];[E-mail];[Téléphone];[Adresse];[Ville];[Code postal];[Pays];[SIRET];[TVA intracommunautaire];[Conditions de paiement];[Mode de paiement];[Compte général];[En sommeil]
+C001;SAS Groupe Martin;Client;Jean Martin;jmartin@groupe-martin.fr;01 42 68 93 15;15 Rue de Rivoli;Paris;75001;France;842 567 321 00045;FR 78 842567321;30 jours;Virement;411000;OFF
+<Insérer des données à partir de cette ligne>;;;;;;;;;;;;;;;

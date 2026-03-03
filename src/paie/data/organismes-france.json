@@ -1,0 +1,544 @@
+{
+  "securite_sociale": [
+    {
+      "type": "URSSAF",
+      "siret": "",
+      "code_institution": "",
+      "raison_sociale": "CCVRP cotisations Securite Sociale"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "31457202500307",
+      "code_institution": "",
+      "raison_sociale": "CGSS DE GUADELOUPE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "31519076900028",
+      "code_institution": "",
+      "raison_sociale": "CGSS DE LA GUYANE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "31463548300014",
+      "code_institution": "",
+      "raison_sociale": "CGSS DE LA REUNION"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "31402496900029",
+      "code_institution": "",
+      "raison_sociale": "CGSS MARTINIQUE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366702000019",
+      "code_institution": "",
+      "raison_sociale": "URSSAF ALSACE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "79496475800016",
+      "code_institution": "",
+      "raison_sociale": "URSSAF AQUITAINE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75367040400013",
+      "code_institution": "",
+      "raison_sociale": "URSSAF AUVERGNE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75367085900012",
+      "code_institution": "",
+      "raison_sociale": "URSSAF BOURGOGNE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366993500012",
+      "code_institution": "",
+      "raison_sociale": "URSSAF BRETAGNE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366868900015",
+      "code_institution": "",
+      "raison_sociale": "URSSAF CENTRE VAL DE LOIRE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366906700016",
+      "code_institution": "",
+      "raison_sociale": "URSSAF CHAMPAGNE ARDENNE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75367124600011",
+      "code_institution": "",
+      "raison_sociale": "URSSAF CORSE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366579200019",
+      "code_institution": "",
+      "raison_sociale": "URSSAF FRANCHE COMTE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366666700014",
+      "code_institution": "",
+      "raison_sociale": "URSSAF ILE DE FRANCE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75367163400014",
+      "code_institution": "",
+      "raison_sociale": "URSSAF LANGUEDOC ROUSSILLON"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366539600013",
+      "code_institution": "",
+      "raison_sociale": "URSSAF LIMOUSIN"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366460500016",
+      "code_institution": "",
+      "raison_sociale": "URSSAF LORRAINE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366337500013",
+      "code_institution": "",
+      "raison_sociale": "URSSAF MIDI PYRENEES"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366258300010",
+      "code_institution": "",
+      "raison_sociale": "URSSAF NORD PAS DE CALAIS"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "53510475300015",
+      "code_institution": "",
+      "raison_sociale": "URSSAF NORMANDIE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366217900017",
+      "code_institution": "",
+      "raison_sociale": "URSSAF PACA"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366178300013",
+      "code_institution": "",
+      "raison_sociale": "URSSAF PAYS DE LA LOIRE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366138700017",
+      "code_institution": "",
+      "raison_sociale": "URSSAF PICARDIE"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75366099100017",
+      "code_institution": "",
+      "raison_sociale": "URSSAF POITOU CHARENTES"
+    },
+    {
+      "type": "URSSAF",
+      "siret": "75367202800014",
+      "code_institution": "",
+      "raison_sociale": "URSSAF RHONE ALPES"
+    },
+    {
+      "type": "MSA",
+      "siret": "",
+      "code_institution": "DMSA77",
+      "raison_sociale": "CPS St Barthelemy"
+    },
+    {
+      "type": "MSA",
+      "siret": "51918013700019",
+      "code_institution": "DMSA11",
+      "raison_sociale": "MSA GRAND SUD (11-66)"
+    },
+    {
+      "type": "MSA",
+      "siret": "52105964200012",
+      "code_institution": "DMSA12",
+      "raison_sociale": "MSA MIDI-PYRENEES NORD (12-46-81-82)"
+    },
+    {
+      "type": "MSA",
+      "siret": "51889806900019",
+      "code_institution": "DMSA13",
+      "raison_sociale": "MSA PROVENCE-AZUR (06-13-83)"
+    },
+    {
+      "type": "MSA",
+      "siret": "50166567300015",
+      "code_institution": "DMSA14",
+      "raison_sociale": "MSA COTES NORMANDES (14-50)"
+    },
+    {
+      "type": "MSA",
+      "siret": "52210544000016",
+      "code_institution": "DMSA18",
+      "raison_sociale": "MSA BEAUCE COEUR DE LOIRE (18-28-41-45)"
+    },
+    {
+      "type": "MSA",
+      "siret": "52995422500019",
+      "code_institution": "DMSA21",
+      "raison_sociale": "MSA BOURGOGNE (21-58-71-89)"
+    },
+    {
+      "type": "MSA",
+      "siret": "52979855100019",
+      "code_institution": "DMSA22",
+      "raison_sociale": "MSA ARMORIQUE (22-29)"
+    },
+    {
+      "type": "MSA",
+      "siret": "52104937900011",
+      "code_institution": "DMSA36",
+      "raison_sociale": "MSA BERRY TOURAINE (36-37)"
+    }
+  ],
+  "retraite": [
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "78466780400012",
+      "code_institution": "R010",
+      "raison_sociale": "AG2R LA MONDIALE"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "77568939400299",
+      "code_institution": "R020",
+      "raison_sociale": "ALLIANCE PROFESSIONNELLE (KLESIA)"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "30412490500036",
+      "code_institution": "R030",
+      "raison_sociale": "APICIL"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "30109790200018",
+      "code_institution": "R050",
+      "raison_sociale": "HUMANIS"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "77567223400070",
+      "code_institution": "R060",
+      "raison_sociale": "MALAKOFF HUMANIS"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "39484530000046",
+      "code_institution": "R080",
+      "raison_sociale": "PRO BTP"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "78569399500042",
+      "code_institution": "R090",
+      "raison_sociale": "IRP AUTO"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "77566587300036",
+      "code_institution": "R100",
+      "raison_sociale": "IRCANTEC"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "78461175300018",
+      "code_institution": "R110",
+      "raison_sociale": "CRC (CAISSE DE RETRAITE COMPLEMENTAIRE)"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "30288073100016",
+      "code_institution": "R120",
+      "raison_sociale": "REUNICA"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "34232735200016",
+      "code_institution": "R130",
+      "raison_sociale": "NOVALIS TAITBOUT"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "78462871600018",
+      "code_institution": "R140",
+      "raison_sociale": "LOURMEL"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "50399836400014",
+      "code_institution": "R150",
+      "raison_sociale": "IRCEM"
+    },
+    {
+      "type": "AGIRC-ARRCO",
+      "siret": "78461393200016",
+      "code_institution": "R160",
+      "raison_sociale": "AUDIENS"
+    },
+    {
+      "type": "CNAV",
+      "siret": "18003502400012",
+      "code_institution": "R200",
+      "raison_sociale": "CNAV (CAISSE NATIONALE D'ASSURANCE VIEILLESSE)"
+    }
+  ],
+  "prevoyance": [
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "43868073500023",
+      "code_institution": "P010",
+      "raison_sociale": "AG2R PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "96920115000013",
+      "code_institution": "P020",
+      "raison_sociale": "APICIL PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "77568939400018",
+      "code_institution": "P030",
+      "raison_sociale": "KLESIA PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "77567400800019",
+      "code_institution": "P040",
+      "raison_sociale": "MALAKOFF HUMANIS PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "39484530000046",
+      "code_institution": "P050",
+      "raison_sociale": "PRO BTP PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "78461393200016",
+      "code_institution": "P060",
+      "raison_sociale": "AUDIENS PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "50399836400014",
+      "code_institution": "P070",
+      "raison_sociale": "IRCEM PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "78462871600018",
+      "code_institution": "P080",
+      "raison_sociale": "LOURMEL PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "78569399500042",
+      "code_institution": "P090",
+      "raison_sociale": "IRP AUTO PREVOYANCE"
+    },
+    {
+      "type": "INSTITUTION DE PREVOYANCE",
+      "siret": "34232735200016",
+      "code_institution": "P100",
+      "raison_sociale": "NOVALIS PREVOYANCE"
+    }
+  ],
+  "assurance": [
+    {
+      "type": "ASSURANCE",
+      "siret": "31093827800272",
+      "code_institution": "A010",
+      "raison_sociale": "AXA FRANCE VIE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "60206248100028",
+      "code_institution": "A020",
+      "raison_sociale": "GENERALI VIE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "34040918800016",
+      "code_institution": "A030",
+      "raison_sociale": "ALLIANZ VIE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "34004986400011",
+      "code_institution": "A040",
+      "raison_sociale": "GROUPAMA GAN VIE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "32086901200034",
+      "code_institution": "A050",
+      "raison_sociale": "SWISS LIFE ASSURANCE ET PATRIMOINE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "34045556200010",
+      "code_institution": "A060",
+      "raison_sociale": "CNP ASSURANCES"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "33895475900019",
+      "code_institution": "A070",
+      "raison_sociale": "CARDIF ASSURANCE VIE"
+    },
+    {
+      "type": "ASSURANCE",
+      "siret": "38515649500016",
+      "code_institution": "A080",
+      "raison_sociale": "PREDICA"
+    }
+  ],
+  "mutuelle": [
+    {
+      "type": "MUTUELLE",
+      "siret": "53851426400015",
+      "code_institution": "M010",
+      "raison_sociale": "HARMONIE MUTUELLE"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "77568536800015",
+      "code_institution": "M020",
+      "raison_sociale": "MGEN"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "52976922000016",
+      "code_institution": "M030",
+      "raison_sociale": "MUTEX"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "78439482600012",
+      "code_institution": "M040",
+      "raison_sociale": "MALAKOFF HUMANIS MUTUELLE"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "77571561600018",
+      "code_institution": "M050",
+      "raison_sociale": "MUTUELLE GENERALE"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "78456954200016",
+      "code_institution": "M060",
+      "raison_sociale": "MILTIS"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "44006434800012",
+      "code_institution": "M070",
+      "raison_sociale": "ALAN"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "78462871600018",
+      "code_institution": "M080",
+      "raison_sociale": "EOVI MCD MUTUELLE"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "77567159000016",
+      "code_institution": "M090",
+      "raison_sociale": "MNT (MUTUELLE NATIONALE TERRITORIALE)"
+    },
+    {
+      "type": "MUTUELLE",
+      "siret": "78444002200012",
+      "code_institution": "M100",
+      "raison_sociale": "SMATIS MUTUELLE"
+    }
+  ],
+  "dgfip": [
+    {
+      "type": "DGFIP",
+      "siret": "",
+      "code_institution": "D010",
+      "raison_sociale": "DGFIP - SIE PARIS"
+    },
+    {
+      "type": "DGFIP",
+      "siret": "",
+      "code_institution": "D020",
+      "raison_sociale": "DGFIP - SIE LYON"
+    },
+    {
+      "type": "DGFIP",
+      "siret": "",
+      "code_institution": "D030",
+      "raison_sociale": "DGFIP - SIE MARSEILLE"
+    },
+    {
+      "type": "DGFIP",
+      "siret": "",
+      "code_institution": "D040",
+      "raison_sociale": "DGFIP - SIE BORDEAUX"
+    },
+    {
+      "type": "DGFIP",
+      "siret": "",
+      "code_institution": "D050",
+      "raison_sociale": "DGFIP - SIE LILLE"
+    }
+  ],
+  "caisse_conges": [
+    {
+      "type": "CAISSE CONGES",
+      "siret": "78425853200014",
+      "code_institution": "CC01",
+      "raison_sociale": "CIBTP ILE DE FRANCE"
+    },
+    {
+      "type": "CAISSE CONGES",
+      "siret": "33247447400012",
+      "code_institution": "CC02",
+      "raison_sociale": "CIBTP GRAND OUEST"
+    },
+    {
+      "type": "CAISSE CONGES",
+      "siret": "77931208200012",
+      "code_institution": "CC03",
+      "raison_sociale": "CIBTP SUD EST"
+    },
+    {
+      "type": "CAISSE CONGES",
+      "siret": "30287605200014",
+      "code_institution": "CC04",
+      "raison_sociale": "CIBTP NORD OUEST"
+    },
+    {
+      "type": "CAISSE CONGES",
+      "siret": "38042879100012",
+      "code_institution": "CC05",
+      "raison_sociale": "CIBTP RHONE ALPES AUVERGNE"
+    }
+  ]
+}

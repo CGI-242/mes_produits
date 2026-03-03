@@ -1,0 +1,189 @@
+/* ========================================
+   PAIE DASHBOARD - PAGE ETABLISSEMENTS
+   ======================================== */
+
+.paie-dashboard {
+  flex: 1;
+}
+
+.paie-dashboard-header {
+  margin-bottom: 20px;
+}
+
+.paie-dashboard-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a2b3c;
+  margin: 0 0 4px;
+}
+
+.paie-dashboard-header p {
+  font-size: 12px;
+  color: #7a8a9b;
+  margin: 0;
+}
+
+.paie-dashboard-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Bouton Ajouter (pill vert, Sage style) */
+.btn-add-etab {
+  padding: 9px 22px;
+  background: #00815d;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s;
+}
+
+.btn-add-etab:hover {
+  background: #006b4d;
+}
+
+/* Bouton Actions (pill outline) */
+.btn-actions-dropdown {
+  padding: 9px 22px;
+  background: #fff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: border-color 0.15s;
+}
+
+.btn-actions-dropdown:hover {
+  border-color: #9ca3af;
+}
+
+/* --- Tableau etablissements (Sage style) --- */
+.etab-table-wrapper {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e5ea;
+}
+
+.etab-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.etab-table thead tr:first-child {
+  background: #2c3e50;
+}
+
+.etab-table thead tr:first-child th {
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  text-align: left;
+  border-bottom: none;
+}
+
+/* Ligne de recherche sous l'en-tete */
+.etab-search-row {
+  background: #fff;
+}
+
+.etab-search-row th {
+  padding: 6px 10px;
+  border-bottom: 1px solid #e2e5ea;
+}
+
+.etab-search-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.etab-search-cell input {
+  width: 100%;
+  padding: 6px 30px 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #374151;
+  background: #fff;
+}
+
+.etab-search-cell input:focus {
+  outline: none;
+  border-color: #00815d;
+}
+
+.etab-search-icon {
+  position: absolute;
+  right: 8px;
+  font-size: 13px;
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+.etab-table td {
+  padding: 12px 14px;
+  font-size: 13px;
+  color: #374151;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.etab-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.etab-table-empty {
+  text-align: center;
+  padding: 30px 14px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* --- Pagination (Sage style) --- */
+.paie-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #6b7280;
+  background: #fff;
+  border: 1px solid #e2e5ea;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+}
+
+.pagination-select {
+  padding: 2px 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #374151;
+  background: #fff;
+  margin: 0 2px;
+}
+
+.pagination-input {
+  width: 30px;
+  padding: 2px 4px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #374151;
+  text-align: center;
+  margin: 0 2px;
+}
